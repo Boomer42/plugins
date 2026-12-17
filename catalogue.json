@@ -18,7 +18,7 @@
 		"description": "An OpenAction plugin for launching desktop applications on Linux"
 	},
 	"me.amankhanna.oadiscord": {
-		"name": "Discord (alpha)",
+		"name": "Discord",
 		"author": "nekename",
 		"repository": "https://github.com/OpenActionPlugins/discord",
 		"description": "An OpenAction plugin for controlling the Discord desktop client"
@@ -35,6 +35,48 @@
 		"repository": "https://github.com/OpenActionPlugins/system",
 		"description": "An OpenAction plugin for displaying system information"
 	},
+	"us.rivul.tacto": {
+		"name": "Tacto Connect",
+		"author": "Rivulus",
+		"repository": "https://github.com/RivulusLive/tacto-connect-source",
+		"description": "OpenAction plugin providing Tacto mobile and keyboard device support"
+	},
+	"com.ags.info_clock": {
+		"name": "Info Clock",
+		"author": "Alex Godinez",
+		"repository": "https://github.com/AlexGdevGT/infobar_clock",
+		"description": "Infobar clock for StreamDeck Neo with OpenDeck software"
+	},
+	"com.marikar.rocrailcontrol": {
+		"name": "RocRail Client",
+		"author": "Achim Marikar",
+		"repository": "https://github.com/am1337/OpenDeck-RocRail-Plugin",
+		"description": "Plugin for OpenDeck that connects to RocRail and enables to control your model train via stream deck"
+	},
+	"info.degois.damien.opendeck.plugins.rotary-command": {
+		"name": "Rotary Generic Command",
+		"author": "babs",
+		"repository": "https://github.com/babs/opendeck-plugins-rotary-command",
+		"description": "Run custom shell commands on rotary encoder actions (CW, CCW, press, long press)"
+	},
+	"com.cadufpolis.monitor-brightness": {
+		"name": "Linux Monitor Brightness",
+		"author": "cadufpolis",
+		"repository": "https://github.com/cadufpolis/linux-monitor-brightness",
+		"description": "Control monitor brightness over DDC/CI from a Stream Deck+ dial (Linux only)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"io.github.cdcxd.herdr": {
+		"name": "herdr agent status",
+		"author": "cdcxd",
+		"repository": "https://github.com/cdcxd/opendeck-herdr-plugin",
+		"description": "Live herdr agent status on a Stream Deck, for OpenDeck on Linux",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.sfgrimes.corsaircontrol": {
 		"name": "Fan Profile Control",
 		"author": "sfgrimes",
@@ -47,17 +89,98 @@
 		"repository": "https://github.com/CronusAK/Pulse-Audio-Stream-Deck-Plugin",
 		"description": "OpenDeck compatible Stream Deck plugin for controling Pulse Audio."
 	},
+	"me.dwot.keylight": {
+		"name": "Key Light Direct",
+		"author": "dwot",
+		"repository": "https://github.com/dwot/opendeck-keylight",
+		"description": "Control Elgato Key Lights from OpenDeck, directly over the network. No companion app needed.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.emaspa.openxlr": {
+		"name": "OpenXLR",
+		"author": "Emanuele Sparvoli",
+		"repository": "https://github.com/emaspa/openxlr",
+		"description": "Linux control suite, PipeWire submixer, and OpenDeck plugin for Elgato XLR interfaces (Wave XLR Pro, XLR Dock, Wave XLR, MK.2)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"xyz.enfalion.twitchviewer": {
+		"name": "Twitch Viewer Deck",
+		"author": "Enfalion",
+		"repository": "https://github.com/Enfalion/Twitch-Viewer-Plugin",
+		"description": "An Twitch Viewer Plugin (Live Avatars, Auto-Rotating Live Slots, Live Switcher, Quick Chat !lurk & MultiTwitch) - Auto DE/EN",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"de.felitendo.obs-tools": {
+		"name": "OBS Tools",
+		"author": "Felitendo",
+		"repository": "https://github.com/FeloDeck/obs-tools",
+		"description": "OBS Studio plugin for OpenDeck",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.gdwhisper.tikclock": {
+		"name": "TikClock",
+		"author": "GDWhisper",
+		"repository": "https://github.com/GDWhisper/opendeck-tikclock",
+		"description": "An OpenAction plugin that displays a digital clock across keys, one digit per key",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.havner.uinput": {
 		"name": "Linux Uinput Simulation",
 		"author": "Lukasz Pawelczyk",
 		"repository": "https://github.com/Havner/uinput-simulation",
 		"description": "Simple plugin for nekename/OpenDeck with uinput keyboard + mouse simulation"
 	},
+	"com.imdevinc.opencodeusage": {
+		"name": "OpenCode Usage",
+		"author": "ImDevinC",
+		"repository": "https://github.com/ImDevinC/opendeck-opencode-usage",
+		"description": "An OpenAction plugin for OpenDeck that shows your opencode API usage on a key",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.imdevinc.openroutercredits": {
+		"name": "OpenRouter Credits",
+		"author": "ImDevinC",
+		"repository": "https://github.com/ImDevinC/opendeck-openrouter-usage",
+		"description": "Shows your remaining OpenRouter credits as USD on an OpenDeck key.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.infamous-pattern.openhomeb": {
+		"name": "OpenHomeB",
+		"author": "Infamous Pattern",
+		"repository": "https://github.com/infamous-pattern/OpenHome",
+		"description": "A Homebridge plugin for OpenDeck",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.kahikara.opendeck-redline": {
 		"name": "Redline Monitor",
 		"author": "Ming",
 		"repository": "https://github.com/kahikara/opendeck-redline-monitor",
 		"description": "A high-performance System Information dashboard for Stream Deck on Linux. Features real-time CPU/GPU monitoring (AMD focus), intelligent disk aggregation, and encoder-based system controls."
+	},
+	"com.lilithmoder.lifx": {
+		"name": "LIFX",
+		"author": "lilithmoder",
+		"repository": "https://github.com/lilithmoder/lifx-opendeck-plugin",
+		"description": "Native Rust OpenDeck plugin for LIFX smart lights over the local LAN protocol - no cloud, no Wine",
+		"flags": {
+			"ai_assisted": true
+		}
 	},
 	"com.victormarin.graphs": {
 		"name": "Graphs",
@@ -70,6 +193,126 @@
 		"author": "Victor Marin",
 		"repository": "https://github.com/mdvictor/opendeck-volume-controller",
 		"description": "A per-application volume control plugin for the Stream Deck using OpenDeck on Linux."
+	},
+	"io.github.millenniumambiguity.warthunder": {
+		"name": "War Thunder Telemetry",
+		"author": "millennIumAMbiguity",
+		"repository": "https://github.com/millennIumAMbiguity/opendeck-warthunder",
+		"description": "Live War Thunder flight data on Stream Deck keys and the Saitek Multi Panel, for OpenDeck",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.mroneleg.kdeconnect": {
+		"name": "KDE Connect",
+		"author": "Mr. One Leg",
+		"repository": "https://github.com/mroneleg/kde-connect-opendeck",
+		"description": "OpenAction plugin for KDE Connect: media, volume, battery, notifications, calls and more on your phone, tablet or computer",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.mrredstonia.clocks": {
+		"name": "Clocks",
+		"author": "MrRedstonia",
+		"repository": "https://github.com/MrRedstonia/opendeck-clocks",
+		"description": "Customizable digital and analog clocks showing local time and date on a key.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"systems.garcia.countdown": {
+		"name": "Countdown",
+		"author": "NyleGarcia",
+		"repository": "https://github.com/NyleGarcia/countdown-opendeck",
+		"description": "Countdown timer plugin for OpenDeck (Stream Deck on Linux)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"systems.garcia.cztimer": {
+		"name": "CZ Timer",
+		"author": "NyleGarcia",
+		"repository": "https://github.com/NyleGarcia/cztimer-opendeck",
+		"description": "Star Citizen contested-zone timers for OpenDeck (Stream Deck on Linux): exec hangar cycle and lights, keycard printers, vault door",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"systems.garcia.gsr": {
+		"name": "GPU Screen Recorder",
+		"author": "NyleGarcia",
+		"repository": "https://github.com/NyleGarcia/gpu-screen-recorder-opendeck",
+		"description": "OpenDeck plugin for GPU Screen Recorder: replay buffer, recording and stream on Stream Deck keys, with one key that saves the buffer.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"systems.garcia.openwave": {
+		"name": "OpenWave",
+		"author": "NyleGarcia",
+		"repository": "https://github.com/NyleGarcia/openwave-opendeck",
+		"description": "OpenDeck plugin for OpenWave — mix, microphone and source volumes plus microphone-group switching from a Stream Deck",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"fr.jourdois.pipewire": {
+		"name": "PipeWire Audio (Native)",
+		"author": "Stephane Jourdois",
+		"repository": "https://github.com/sjourdois/opendeck-pipewire",
+		"description": "Native Rust PipeWire/WirePlumber audio control plugin for OpenDeck — no Node.js",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.t01ik.macoscontrols": {
+		"name": "macOS Controls",
+		"author": "Anatoliy Shulika",
+		"repository": "https://github.com/T01iK/opendeck-mac-controls",
+		"description": "Native macOS controls: volume, media, brightness, Control Center switches, launchers, Shortcuts, apps and a hardware monitor.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"at.terrorwolf.helldivers2": {
+		"name": "Helldivers2",
+		"author": "Terrorwolf",
+		"repository": "https://github.com/Terrorwolf01/opendeck-helldivers2",
+		"description": "A Plugin Providing all Helldivers2 Stratagems."
+	},
+	"at.terrorwolf.linkwarden": {
+		"name": "Linkwarden",
+		"author": "Terrorwolf",
+		"repository": "https://github.com/Terrorwolf01/streamdeck-linkwarden",
+		"description": "Add links to Linkwarden and open your instance, right from your Stream Deck.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"io.github.tonyheadband.opendeck-steam": {
+		"name": "Steam Dashboard Controller",
+		"author": "Antonio Frontino",
+		"repository": "https://github.com/TonyHeadband/opendeck-steam-plugin",
+		"description": "Steam status, navigation, game launch and friend presence keys for OpenDeck on Linux",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"de.felitendo.voicenux": {
+		"name": "Voicenux",
+		"author": "Felitendo",
+		"repository": "https://github.com/voicenux/voicenux-plugin",
+		"description": "Voicenux plugin for OpenDeck",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"net.parrec.deck.windows-essentials": {
+		"name": "Windows Essentials",
+		"author": "Xavi Parrec",
+		"repository": "https://github.com/xaviparrec/windows-essentials-opendeck",
+		"description": "Windows volume, media, application and power controls for OpenDeck."
 	},
 	"st.lynx.plugins.opendeck-akp03": {
 		"name": "Ajazz AKP03 / Mirabox N3",
@@ -89,11 +332,83 @@
 		"repository": "https://github.com/ambiso/opendeck-akp05",
 		"description": "An unofficial OpenDeck plugin for Ajazz Akp05 / Mirabox N4-family devices"
 	},
+	"com.coreparadox.opendeck.magtran-m3": {
+		"name": "MagTran M3",
+		"author": "CoreParadox",
+		"repository": "https://github.com/CoreParadox/opendeck-magtran-m3",
+		"description": "An unofficial OpenDeck plugin adding device support for MagTran M3 devices."
+	},
+	"com.geeksville.touchypad": {
+		"name": "Touchy-Pad",
+		"author": "Geeksville",
+		"repository": "https://github.com/geeksville/touchy-pad",
+		"description": "An open-source graphical touchpad/macropad project",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.glmagalhaes.ulanzi.d200": {
+		"name": "Ulanzi D200",
+		"author": "glmagalhaes, MQuest and MTesseracT",
+		"repository": "https://github.com/glmagalhaes/rs-ulanzi-d200",
+		"description": "An unofficial plugin to use Ulanzi D200(H) with OpenDeck"
+	},
+	"com.github.grizbeard.opendeck-mirabox293v3": {
+		"name": "Mirabox 293 V3",
+		"author": "Grizbeard",
+		"repository": "https://github.com/Grizbeard/opendeck-mirabox293v3",
+		"description": "Unofficial OpenDeck device support plugin for the MiraBox Stream Dock 293 V3 (USB 6603:1006)",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
 	"com.github.ibanks42.opendeck-m18": {
 		"name": "VSD Inside M18 / Mirabox M18",
 		"author": "ibanks42",
 		"repository": "https://github.com/ibanks42/opendeck-m18",
 		"description": "An unofficial OpenDeck plugin for Mirabox M18 / VSD Inside M18-family devices"
+	},
+	"com.github.mean-ui-thread.opendeck-stream-dock-xl": {
+		"name": "VSD Inside / Mirabox Stream Dock XL",
+		"author": "Mean-UI-Thread",
+		"repository": "https://github.com/mean-ui-thread/opendeck-stream-dock-xl",
+		"description": "An unofficial plugin for VSD Inside / Mirabox Stream Dock XL-family devices"
+	},
+	"com.mika.plugins.opendeck-duo87": {
+		"name": "Womier DUO87",
+		"author": "Mika",
+		"repository": "https://github.com/MikaBust/opendeck-duo87",
+		"description": "An unofficial plugin for the Womier DUO87 keyboard's detachable screen module."
+	},
+	"io.github.millenniumambiguity.saitekmultipanel": {
+		"name": "Saitek Pro Flight Multi Panel",
+		"author": "millennIumAMbiguity",
+		"repository": "https://github.com/millennIumAMbiguity/opendeck-saitek-multipanel",
+		"description": "OpenDeck device plugin for the Logitech/Saitek Pro Flight Multi Panel",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.monkeykiller.plugins.opendeck-ss550": {
+		"name": "Redragon Streamcraft SS550",
+		"author": "MonkeyKiller",
+		"repository": "https://github.com/MMonkeyKiller/opendeck-ss550",
+		"description": "An unofficial OpenDeck plugin for the Redragon Streamcraft SS550"
+	},
+	"pl.sotomski.opendeck.openmasterhub": {
+		"name": "Unofficial MasterHub Device Support",
+		"author": "OpenMasterHub",
+		"repository": "https://github.com/OpenMasterHub/openmasterhub",
+		"description": "An unofficial OpenDeck device plugin for the MasterHub.",
+		"flags": {
+			"ai_assisted": true
+		}
+	},
+	"com.github.pomeo.opendeck-mirabox-n1": {
+		"name": "Mirabox N1",
+		"author": "Sergey Ovechkin",
+		"repository": "https://github.com/pomeo/opendeck-mirabox-n1",
+		"description": "An unofficial OpenDeck plugin for the Mirabox N1"
 	},
 	"com.5e.hwinfo-reader": {
 		"name": "HWiNFO Reader",
@@ -338,6 +653,12 @@
 		"author": "dddice",
 		"repository": "https://github.com/dddice/dddice-stream-deck-plugin",
 		"description": null
+	},
+	"gg.dennis.firebot": {
+		"name": "Firebot",
+		"author": "DennisOnTheInternet",
+		"repository": "https://github.com/dennisrijsdijk/firebot-streamdeck",
+		"description": "Elgato Stream Deck plugin to interact with Firebot"
 	},
 	"audio.dhd.s52": {
 		"name": "DHD Stream Deck",
@@ -733,6 +1054,18 @@
 		"repository": "https://github.com/mjbnz/streamdeck-api-request",
 		"description": "StreamDeck API Request Plugin"
 	},
+	"com.moeilijk.hwinfo": {
+		"name": "HWiNFO",
+		"author": "moeilijk",
+		"repository": "https://github.com/moeilijk/hwinfo-streamdeck",
+		"description": "Monitor sensor readings with this HWiNFO64 Stream Deck Plugin"
+	},
+	"com.moeilijk.lhm": {
+		"name": "Libre Hardware Monitor",
+		"author": "moeilijk",
+		"repository": "https://github.com/moeilijk/lhm-streamdeck",
+		"description": "Monitor sensor readings with this LibreHardwareMonitor Stream Deck Plugin"
+	},
 	"com.mongeon.mm": {
 		"name": "MM.StreamDeck",
 		"author": "Gabriel Mongeon",
@@ -762,6 +1095,12 @@
 		"author": "Neil Enns",
 		"repository": "https://github.com/neilenns/streamdeck-vatis",
 		"description": "vATIS actions for Stream Deck"
+	},
+	"com.hotspot.streamdock.discord": {
+		"name": "Discord (alternative)",
+		"author": "Mirabox and nekename",
+		"repository": "https://github.com/nekename/mirabox-discord-plugin-opendeck",
+		"description": "Cleaned up fork of the Discord plugin for Mirabox Stream Dock, modified for OpenDeck compatibility"
 	},
 	"tech.flighttracker.streamdeck": {
 		"name": "Flight Tracker",
@@ -904,12 +1243,6 @@
 		"author": "Sergey Tihon",
 		"repository": "https://github.com/sergey-tihon/streamdeck-homebridge",
 		"description": "Control devices connected to your Homebridge server from Elgato Stream Deck"
-	},
-	"com.exension.hwinfo": {
-		"name": "HWiNFO",
-		"author": "exension",
-		"repository": "https://github.com/shayne/hwinfo-streamdeck",
-		"description": "Monitor sensor readings with this HWiNFO64 Stream Deck Plugin"
 	},
 	"com.exension.stocks": {
 		"name": "Stocks",

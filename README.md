@@ -18,6 +18,7 @@ To submit your plugin to the OpenAction Marketplace, please follow these steps:
     - The key should be your plugin's **bundle ID**.
     - The `name` and `author` fields must exactly match the values in your plugin's manifest file.
     - The `description` field should match the sidebar description of your plugin's GitHub repository.
+    - If your plugin is AI-assisted, add the `"ai_assisted": true` flag to the `flags` object in your entry. If your plugin is not AI-assisted, you can omit this field.
 3. **Correct Placement**: Ensure your entry is added to the correct logical section in `catalogue.json`. The catalog is organized in the following order:
     1. **Official plugins from the OpenAction project**
     2. **Native OpenAction plugins** (probably where you want to add your plugin)
@@ -29,6 +30,4 @@ To submit your plugin to the OpenAction Marketplace, please follow these steps:
 
 Once you have added your entry to the appropriate section, submit a Pull Request to this repository for review.
 
-### Alternative Method (The Easy Way)
-
-If you prefer an easier route, simply get in contact with us via Matrix, Discord, or by opening a GitHub Issue in this repository. Drop your plugin's repository URL, and a maintainer will add the plugin for you!
+Pull requests that change the catalogue are checked automatically. The check verifies the repository topic, manifest metadata, repository description, bundle ID, latest-release artifacts, icon format and resolution, section placement, and repository URL ordering before maintainers review the submission.
